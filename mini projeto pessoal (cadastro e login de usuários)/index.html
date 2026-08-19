@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de login</title>
+    <style>
+        body{   
+            font-family: Arial;  
+            display: flex;
+            justify-content: center;    
+            margin-top: 100px;
+            background: black;
+            color: white;
+        }
+        .caixa{
+            font-family: Arial;
+            background: gray;
+            padding: 20px;
+            border-radius: 25px;    
+            text-align: center;
+                
+        }
+        input{
+            display: block;
+            margin: 10px auto;
+            padding: 8px;
+            width: 80vh;
+            border-radius: 25px;
+        }
+        button{
+            margin:5px; 
+            padding: 8px 15px;
+            cursor: pointer;
+        }
+        ::placeholder{
+            text-align: center;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="caixa">
+        <h2>Acesso ao Sistema</h2>
+        <input type="text" id="usuario" placeholder="Digite um usuário">
+        <input type="password" id="senha"   placeholder="digite uma senha">
+
+        <button onclick="cadastrar()">Cadastrar</button>        
+        <button onclick="entrar()">Entrar</button>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
