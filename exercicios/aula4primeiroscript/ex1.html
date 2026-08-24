@@ -15,13 +15,17 @@
     </style>
 </head>
 <body>
-    <h1>olá, mundo!</h1>
+    <h1 id="mensagem">ola mundo!</h1> 
+
     <p>olá</p>
     <script>
-        window.alert('minha primeira mensagem!')
-        window.confirm('eu sabo ok ou cancelar?')
-        window.prompt ('digitar')
+        let nome = window.prompt ('qual seu nome?') 
+        window.alert ('eae,' + nome)
+        let titulo = document.getElementById("mensagem")
+        if (nome !== null && nome !==""){
+            titulo.textContent ="ola "+ nome + "!"
 
+        }
 
 
     </script>
